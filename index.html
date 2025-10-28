@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Free Gamer Studio - Level Up Your Game</title>
+    <meta name="description" content="Welcome to Free Gamer Studio - where passion meets power. Join our gaming community and level up your game.">
+    <meta name="keywords" content="gaming, esports, studio, gamers, community, tournaments">
+    
+    <meta property="og:title" content="Free Gamer Studio - Level Up Your Game">
+    <meta property="og:description" content="Welcome to Free Gamer Studio - where passion meets power. Join our gaming community.">
+    
+    <meta name="twitter:title" content="Free Gamer Studio - Level Up Your Game">
+    <meta name="twitter:description" content="Welcome to Free Gamer Studio - where passion meets power.">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/framer-motion@11.0.8/dist/framer-motion.js"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #a855f7;
+            --secondary-color: #3b82f6;
+            --accent-color: #06b6d4;
+            --bg-dark: #0a0a0f;
+            --bg-darker: #050508;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background: var(--bg-dark);
+            color: white;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Orbitron', sans-serif;
+        }
+    }
+
+    @layer components {
+        .btn-glow {
+            @apply px-8 py-3 rounded-lg font-bold text-lg transition-all duration-300;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+        }
+        
+        .btn-glow:hover {
+            box-shadow: 0 0 30px rgba(168, 85, 247, 0.8);
+            transform: translateY(-2px);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-glow {
+            @apply bg-gray-900 bg-opacity-50 backdrop-blur-sm rounded-xl p-6 border border-gray-800 transition-all duration-300;
+        }
+        
+        .card-glow:hover {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 30px rgba(168, 85, 247, 0.3);
+            transform: translateY(-5px);
+        }
+    }
+
+    @layer utilities {
+        .text-shadow {
+            text-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/Navbar.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/About.js"></script>
+    <script type="text/babel" src="components/Games.js"></script>
+    <script type="text/babel" src="components/Team.js"></script>
+    <script type="text/babel" src="components/Events.js"></script>
+    <script type="text/babel" src="components/Contact.js"></script>
+    <script type="text/babel" src="components/Background.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
